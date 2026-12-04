@@ -495,12 +495,21 @@
     "status": "applied"
   },
   {
+    "button": "START",
+    "created": "2026-12-04T21:12:05Z",
+    "duration": 12,
     "issue": 97,
     "player": "robsondelfino43-glitch",
-    "created": "2026-12-04T21:12:05Z",
+    "state_sha256": "9ec6f2ecca362c176c3e5592c1468cf4c38e24404fa8f5eea54c70a421cfc669",
+    "status": "applied"
+  },
+  {
+    "issue": 98,
+    "player": "robsondelfino43-glitch",
+    "created": "2026-12-04T21:12:29Z",
     "status": "applied",
     "button": "START",
     "duration": 12,
-    "state_sha256": "9ec6f2ecca362c176c3e5592c1468cf4c38e24404fa8f5eea54c70a421cfc669"
+    "state_sha256": "4895659aa6ce632d49ed12ac6e43f4eb23005fb8134e4679049ccdf3744a40e2"
   }
 ]

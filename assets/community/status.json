@@ -3,17 +3,17 @@
   "version": "0.10.5",
   "core_sha256": "93ada796a83e00994d57682b304033c5c122a74ac60ebe35ef18cfe53d4e2247",
   "rom_sha256": null,
-  "frames": 31964,
-  "total": 49,
+  "frames": 32036,
+  "total": 50,
   "last": {
-    "issue": 97,
+    "issue": 98,
     "player": "robsondelfino43-glitch",
-    "created": "2026-12-04T21:12:05Z",
+    "created": "2026-12-04T21:12:29Z",
     "status": "applied",
     "button": "START",
     "duration": 12,
-    "state_sha256": "9ec6f2ecca362c176c3e5592c1468cf4c38e24404fa8f5eea54c70a421cfc669"
+    "state_sha256": "4895659aa6ce632d49ed12ac6e43f4eb23005fb8134e4679049ccdf3744a40e2"
   },
-  "screen_sha256": "1de95002ae713c141e8b83a4ca98b894ea59b56dbae3c682e845d6017aae65e0",
+  "screen_sha256": "c14d671f0a597ab1ff6de5955187f573072f286cda3e192b3ffcb57d0da0501e",
   "mode": "firered"
 }
