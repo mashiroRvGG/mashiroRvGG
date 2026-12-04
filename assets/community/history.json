@@ -504,12 +504,12 @@
     "status": "applied"
   },
   {
+    "button": "START",
+    "created": "2026-12-04T21:12:29Z",
+    "duration": 12,
     "issue": 98,
     "player": "robsondelfino43-glitch",
-    "created": "2026-12-04T21:12:29Z",
-    "status": "applied",
-    "button": "START",
-    "duration": 12,
-    "state_sha256": "4895659aa6ce632d49ed12ac6e43f4eb23005fb8134e4679049ccdf3744a40e2"
+    "state_sha256": "4895659aa6ce632d49ed12ac6e43f4eb23005fb8134e4679049ccdf3744a40e2",
+    "status": "applied"
   }
 ]
