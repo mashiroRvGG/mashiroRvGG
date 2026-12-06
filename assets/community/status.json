@@ -3,17 +3,17 @@
   "version": "0.10.5",
   "core_sha256": "93ada796a83e00994d57682b304033c5c122a74ac60ebe35ef18cfe53d4e2247",
   "rom_sha256": null,
-  "frames": 32036,
-  "total": 50,
+  "frames": 32108,
+  "total": 51,
   "last": {
-    "button": "START",
-    "created": "2026-12-04T21:12:29Z",
+    "issue": 99,
+    "player": "mashiroRvGG",
+    "created": "2026-12-06T04:07:16Z",
+    "status": "applied",
+    "button": "LEFT",
     "duration": 12,
-    "issue": 98,
-    "player": "robsondelfino43-glitch",
-    "state_sha256": "4895659aa6ce632d49ed12ac6e43f4eb23005fb8134e4679049ccdf3744a40e2",
-    "status": "applied"
+    "state_sha256": "0717b6a16ecd8e93d62af66c545bf17ef497407c9cb2569d645168b96d833e11"
   },
-  "screen_sha256": "c14d671f0a597ab1ff6de5955187f573072f286cda3e192b3ffcb57d0da0501e",
+  "screen_sha256": "7a856c1d35c6f6c7ecd4b9a383c8bd85af4473758234d6eeee6d7c7e47a8664c",
   "mode": "firered"
 }

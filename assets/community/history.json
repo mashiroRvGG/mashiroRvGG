@@ -511,5 +511,14 @@
     "player": "robsondelfino43-glitch",
     "state_sha256": "4895659aa6ce632d49ed12ac6e43f4eb23005fb8134e4679049ccdf3744a40e2",
     "status": "applied"
+  },
+  {
+    "issue": 99,
+    "player": "mashiroRvGG",
+    "created": "2026-12-06T04:07:16Z",
+    "status": "applied",
+    "button": "LEFT",
+    "duration": 12,
+    "state_sha256": "0717b6a16ecd8e93d62af66c545bf17ef497407c9cb2569d645168b96d833e11"
   }
 ]
