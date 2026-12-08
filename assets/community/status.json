@@ -6,13 +6,13 @@
   "frames": 32252,
   "total": 53,
   "last": {
+    "button": "RIGHT",
+    "created": "2026-12-07T10:47:15Z",
+    "duration": 12,
     "issue": 101,
     "player": "mufalla5",
-    "created": "2026-12-07T10:47:15Z",
-    "status": "applied",
-    "button": "RIGHT",
-    "duration": 12,
-    "state_sha256": "217c2a865c61b50a0986b9ff29831502bbe84e411f9fbda9832c51d7b78142ef"
+    "state_sha256": "217c2a865c61b50a0986b9ff29831502bbe84e411f9fbda9832c51d7b78142ef",
+    "status": "applied"
   },
   "screen_sha256": "9babb347053dbd568979e69ddd87617edb9cb2299e08d64152ffdc1c794d2483",
   "mode": "firered"
