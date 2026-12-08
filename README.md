@@ -11,7 +11,7 @@
 
 [How to play](#how-to-play) · [How it works](docs/community-gba.md)
 
-<img src="https://raw.githubusercontent.com/mashiroRvGG/mashiroRvGG/main/assets/community/console-1e7fdecba590b7c2.png" alt="GitBoy Advanced — actual GBA gameplay captured by mGBA" width="660" />
+<img src="https://raw.githubusercontent.com/mashiroRvGG/mashiroRvGG/main/assets/community/console-9f8122bcbe43a3bf.png" alt="GitBoy Advanced — actual GBA gameplay captured by mGBA" width="660" />
 
 <sub>Latest game snapshot · updates when GitHub Actions finishes</sub>
 
@@ -75,7 +75,7 @@ GitHub Actions needs time to run your command and publish the new screen. A busy
 
 | LAST ACTION | LAST PLAYER | COMMUNITY COMMANDS |
 | :---: | :---: | :---: |
-| LEFT · 12 frames | mashiroRvGG | 51 |
+| RIGHT · 12 frames | mufalla5 | 53 |
 
 [How to play](#how-to-play) · [Leaderboard](#global-leaderboard--top-10) · [How it works](docs/community-gba.md)
 
@@ -93,9 +93,9 @@ GitHub Actions needs time to run your command and publish the new screen. A busy
 | 🥈 | [@ianfilipe](https://github.com/ianfilipe) | **5** |
 | 🥉 | [@lazyboysobusy](https://github.com/lazyboysobusy) | **5** |
 | 4 | [@joao-bortoluz](https://github.com/joao-bortoluz) | **4** |
-| 5 | [@henrique05melo-spec](https://github.com/henrique05melo-spec) | **2** |
-| 6 | [@itim245](https://github.com/itim245) | **2** |
-| 7 | [@mufalla5](https://github.com/mufalla5) | **2** |
+| 5 | [@mufalla5](https://github.com/mufalla5) | **4** |
+| 6 | [@henrique05melo-spec](https://github.com/henrique05melo-spec) | **2** |
+| 7 | [@itim245](https://github.com/itim245) | **2** |
 | 8 | [@robsondelfino43-glitch](https://github.com/robsondelfino43-glitch) | **2** |
 | 9 | [@bico2007](https://github.com/bico2007) | **1** |
 | 10 | [@dkariio](https://github.com/dkariio) | **1** |

@@ -520,5 +520,23 @@
     "player": "mashiroRvGG",
     "state_sha256": "0717b6a16ecd8e93d62af66c545bf17ef497407c9cb2569d645168b96d833e11",
     "status": "applied"
+  },
+  {
+    "issue": 100,
+    "player": "mufalla5",
+    "created": "2026-12-07T10:46:50Z",
+    "status": "applied",
+    "button": "RIGHT",
+    "duration": 12,
+    "state_sha256": "89f4961828fc063ac5df15afacb4130dde4a2d6a5bd6fb7c1143ac9c48b64f08"
+  },
+  {
+    "issue": 101,
+    "player": "mufalla5",
+    "created": "2026-12-07T10:47:15Z",
+    "status": "applied",
+    "button": "RIGHT",
+    "duration": 12,
+    "state_sha256": "217c2a865c61b50a0986b9ff29831502bbe84e411f9fbda9832c51d7b78142ef"
   }
 ]
