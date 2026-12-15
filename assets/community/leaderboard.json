@@ -43,20 +43,20 @@
   },
   {
     "rank": 8,
+    "player": "mashiroRvGG",
+    "commands": 2,
+    "profile": "https://github.com/mashiroRvGG"
+  },
+  {
+    "rank": 9,
     "player": "robsondelfino43-glitch",
     "commands": 2,
     "profile": "https://github.com/robsondelfino43-glitch"
   },
   {
-    "rank": 9,
+    "rank": 10,
     "player": "bico2007",
     "commands": 1,
     "profile": "https://github.com/bico2007"
-  },
-  {
-    "rank": 10,
-    "player": "dkariio",
-    "commands": 1,
-    "profile": "https://github.com/dkariio"
   }
 ]

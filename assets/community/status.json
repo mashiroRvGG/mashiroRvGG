@@ -3,17 +3,17 @@
   "version": "0.10.5",
   "core_sha256": "93ada796a83e00994d57682b304033c5c122a74ac60ebe35ef18cfe53d4e2247",
   "rom_sha256": null,
-  "frames": 32252,
-  "total": 53,
+  "frames": 32324,
+  "total": 54,
   "last": {
-    "button": "RIGHT",
-    "created": "2026-12-07T10:47:15Z",
+    "issue": 102,
+    "player": "mashiroRvGG",
+    "created": "2026-12-15T15:26:38Z",
+    "status": "applied",
+    "button": "DOWN",
     "duration": 12,
-    "issue": 101,
-    "player": "mufalla5",
-    "state_sha256": "217c2a865c61b50a0986b9ff29831502bbe84e411f9fbda9832c51d7b78142ef",
-    "status": "applied"
+    "state_sha256": "417da9a49175d75fdb79ee6cc4ec7caf0bf6f77e45a8c9b21fb1b12d4e573b63"
   },
-  "screen_sha256": "9babb347053dbd568979e69ddd87617edb9cb2299e08d64152ffdc1c794d2483",
+  "screen_sha256": "43e2bfda3d54877dfa23ff2fb6622498e94d79fde5f4154e2f1a1b42af53efbc",
   "mode": "firered"
 }
