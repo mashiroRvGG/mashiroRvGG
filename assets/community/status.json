@@ -6,13 +6,13 @@
   "frames": 32324,
   "total": 54,
   "last": {
+    "button": "DOWN",
+    "created": "2026-12-15T15:26:38Z",
+    "duration": 12,
     "issue": 102,
     "player": "mashiroRvGG",
-    "created": "2026-12-15T15:26:38Z",
-    "status": "applied",
-    "button": "DOWN",
-    "duration": 12,
-    "state_sha256": "417da9a49175d75fdb79ee6cc4ec7caf0bf6f77e45a8c9b21fb1b12d4e573b63"
+    "state_sha256": "417da9a49175d75fdb79ee6cc4ec7caf0bf6f77e45a8c9b21fb1b12d4e573b63",
+    "status": "applied"
   },
   "screen_sha256": "43e2bfda3d54877dfa23ff2fb6622498e94d79fde5f4154e2f1a1b42af53efbc",
   "mode": "firered"

@@ -18,6 +18,15 @@
     "status": "applied"
   },
   {
+    "button": "DOWN",
+    "created": "2026-12-15T15:26:38Z",
+    "duration": 12,
+    "issue": 102,
+    "player": "mashiroRvGG",
+    "state_sha256": "417da9a49175d75fdb79ee6cc4ec7caf0bf6f77e45a8c9b21fb1b12d4e573b63",
+    "status": "applied"
+  },
+  {
     "button": "START",
     "created": "2026-10-11T23:07:00Z",
     "duration": 12,
@@ -538,14 +547,5 @@
     "player": "mashiroRvGG",
     "state_sha256": "0717b6a16ecd8e93d62af66c545bf17ef497407c9cb2569d645168b96d833e11",
     "status": "applied"
-  },
-  {
-    "issue": 102,
-    "player": "mashiroRvGG",
-    "created": "2026-12-15T15:26:38Z",
-    "status": "applied",
-    "button": "DOWN",
-    "duration": 12,
-    "state_sha256": "417da9a49175d75fdb79ee6cc4ec7caf0bf6f77e45a8c9b21fb1b12d4e573b63"
   }
 ]
